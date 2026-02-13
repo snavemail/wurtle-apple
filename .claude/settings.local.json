@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-expo-app@latest frontend --template tabs)",
+      "Bash(where:*)",
+      "Bash(where npx:*)",
+      "Bash(cmd /c \"where node && where npm && where npx\")",
+      "Bash(cmd /c \"node --version\")",
+      "Bash(powershell -Command:*)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(npx create-expo-app@latest:*)",
+      "Bash(ls:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(curl:*)"
+    ]
+  }
+}
